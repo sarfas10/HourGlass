@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HourGlass — The Startup OS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #09090f;
+      overflow-x: hidden;
+    }
+
+    .grid-bg {
+      background-image:
+        radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    .glass {
+      background: rgba(18, 18, 28, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 0 30px rgba(93, 93, 255, 0.08);
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(99,102,241,0.25), transparent 70%);
+      filter: blur(50px);
+      z-index: 0;
+      top: 10%;
+      right: -10%;
+    }
+
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-5px);
+      border-color: rgba(99,102,241,0.5);
+      box-shadow: 0 0 25px rgba(99,102,241,0.15);
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #ffffff, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="text-white grid-bg min-h-screen">
+
+  <div class="hero-glow"></div>
+
+  <!-- NAVBAR -->
+  <header class="w-full px-6 lg:px-20 py-6 relative z-20">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-3 h-3 rounded-full bg-indigo-500"></div>
+        <h1 class="text-lg font-semibold tracking-wide">HourGlass</h1>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-10 text-sm text-gray-400">
+        <a href="#features" class="hover:text-white transition">Platform</a>
+        <a href="#vision" class="hover:text-white transition">Vision</a>
+        <a href="#development" class="hover:text-white transition">Development</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+
+      <button class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 transition text-sm font-medium">
+        Join Waitlist
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative px-6 lg:px-20 pt-16 pb-24 z-10">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT -->
+      <div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-xs text-gray-300 mb-8">
+          <span class="w-2 h-2 rounded-full bg-green-400"></span>
+          ERP platform currently in development
+        </div>
+
+        <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-8">
+          The Operating
+          <span class="gradient-text">System</span>
+          for Modern Startups
+        </h1>
+
+        <p class="text-gray-400 text-lg leading-relaxed max-w-xl mb-10">
+          Centralized project management, team hierarchies, role-based access,
+          workflows, and operational planning built specifically for growing startups.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <button class="px-7 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 transition font-medium">
+            Request Early Access
+          </button>
+
+          <button class="px-7 py-4 rounded-2xl glass hover:border-indigo-500 transition font-medium">
+            View Concept
+          </button>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="relative">
+        <div class="glass rounded-3xl p-6 border border-indigo-500/20 overflow-hidden">
+
+          <!-- MOCK NAV -->
+          <div class="flex items-center justify-between mb-8">
+            <div class="flex gap-3">
+              <div class="w-3 h-3 rounded-full bg-red-400"></div>
+              <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+              <div class="w-3 h-3 rounded-full bg-green-400"></div>
+            </div>
+
+            <div class="text-sm text-gray-500">ERP Dashboard</div>
+          </div>
+
+          <!-- DASHBOARD -->
+          <div class="grid grid-cols-2 gap-5">
+
+            <div class="glass rounded-2xl p-5 h-40">
+              <div class="text-gray-400 text-sm mb-4">Projects</div>
+              <div class="text-4xl font-bold">24</div>
+
+              <div class="mt-6 w-full h-2 rounded-full bg-gray-800 overflow-hidden">
+                <div class="w-3/4 h-full bg-indigo-500 rounded-full"></div>
+              </div>
+            </div>
+
+            <div class="glass rounded-2xl p-5 h-40">
+              <div class="text-gray-400 text-sm mb-4">Teams</div>
+              <div class="text-4xl font-bold">8</div>
+
+              <div class="flex gap-2 mt-6">
+                <div class="w-10 h-10 rounded-full bg-indigo-500"></div>
+                <div class="w-10 h-10 rounded-full bg-purple-500"></div>
+                <div class="w-10 h-10 rounded-full bg-blue-500"></div>
+              </div>
+            </div>
+
+            <div class="glass rounded-2xl p-5 col-span-2 h-52 relative overflow-hidden">
+              <div class="text-gray-400 text-sm mb-6">Workflow Analytics</div>
+
+              <div class="absolute bottom-0 left-0 w-full flex items-end gap-3 px-6 pb-6">
+                <div class="w-10 bg-indigo-500/70 rounded-t-xl h-24"></div>
+                <div class="w-10 bg-indigo-500 rounded-t-xl h-36"></div>
+                <div class="w-10 bg-indigo-400 rounded-t-xl h-20"></div>
+                <div class="w-10 bg-purple-500 rounded-t-xl h-44"></div>
+                <div class="w-10 bg-indigo-300 rounded-t-xl h-28"></div>
+                <div class="w-10 bg-blue-500 rounded-t-xl h-32"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- FLOATING CARD -->
+        <div class="absolute -bottom-6 -left-6 glass rounded-2xl p-5 w-64 border border-indigo-500/20">
+          <div class="text-sm text-gray-400 mb-3">Team Velocity</div>
+          <div class="text-2xl font-bold">+26%</div>
+          <p class="text-xs text-gray-500 mt-2">Operational performance growth</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="px-6 lg:px-20 py-24 relative z-10">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="mb-16 text-center">
+        <h2 class="text-4xl font-bold mb-4">Core Platform Modules</h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">
+          Built to help startups manage internal operations without relying on disconnected tools.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-500/20 flex items-center justify-center text-2xl mb-6">
+            📁
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Project Management</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Organize projects, track progress, assign responsibilities, and streamline workflows.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center text-2xl mb-6">
+            👥
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Team Hierarchies</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Create departments, reporting structures, and role-based organizational systems.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="w-14 h-14 rounded-2xl bg-blue-500/20 flex items-center justify-center text-2xl mb-6">
+            🔐
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Authentication</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Secure login systems with customizable permissions and access control.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-500/20 flex items-center justify-center text-2xl mb-6">
+            ⚡
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Workflow Automation</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Build structured operational workflows for growing startup teams.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center text-2xl mb-6">
+            📊
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Operational Analytics</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Monitor activity, team productivity, and operational performance.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="w-14 h-14 rounded-2xl bg-blue-500/20 flex items-center justify-center text-2xl mb-6">
+            🚀
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Startup Scalability</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Designed to evolve alongside fast-growing startups and modern teams.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- VISION -->
+  <section id="vision" class="px-6 lg:px-20 py-24 relative z-10">
+    <div class="max-w-5xl mx-auto text-center">
+
+      <div class="glass rounded-[40px] p-14 border border-indigo-500/20">
+        <h2 class="text-5xl font-bold leading-tight mb-8">
+          Building the Future
+          <span class="gradient-text">Operating System</span>
+          for Startups
+        </h2>
+
+        <p class="text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto">
+          HourGlass is currently being developed to simplify how startups manage operations,
+          projects, workflows, and organizational structures through one centralized platform.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVELOPMENT -->
+  <section id="development" class="px-6 lg:px-20 py-24 relative z-10">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <h2 class="text-4xl font-bold mb-6">
+          Currently Under Active Development
+        </h2>
+
+        <p class="text-gray-400 text-lg leading-relaxed mb-8">
+          The platform is currently in its development phase with core architecture,
+          workflows, dashboards, and operational modules actively being built.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <button class="px-7 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 transition font-medium">
+            Follow Progress
+          </button>
+
+          <button class="px-7 py-4 rounded-2xl glass hover:border-indigo-500 transition font-medium">
+            Connect
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-5">
+        <div class="glass rounded-3xl p-8 h-48 flex flex-col justify-between">
+          <div class="text-gray-400">Architecture</div>
+          <div class="text-5xl font-bold">Core</div>
+        </div>
+
+        <div class="glass rounded-3xl p-8 h-48 flex flex-col justify-between">
+          <div class="text-gray-400">Authentication</div>
+          <div class="text-5xl font-bold">RBAC</div>
+        </div>
+
+        <div class="glass rounded-3xl p-8 h-48 flex flex-col justify-between">
+          <div class="text-gray-400">Projects</div>
+          <div class="text-5xl font-bold">Flow</div>
+        </div>
+
+        <div class="glass rounded-3xl p-8 h-48 flex flex-col justify-between">
+          <div class="text-gray-400">Operations</div>
+          <div class="text-5xl font-bold">Scale</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="px-6 lg:px-20 py-10 border-t border-white/5 relative z-10">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-6">
+
+      <div>
+        <h3 class="text-xl font-semibold mb-2">HourGlass</h3>
+        <p class="text-gray-500 text-sm">
+          Building the startup operating system.
+        </p>
+      </div>
+
+      <div class="text-gray-400 text-sm text-center lg:text-right">
+        <p class="text-white font-medium mb-2">Muhammed Sarfas</p>
+        <p class="mb-1">muhammedsarfas03@gmail.com</p>
+        <p>+91 8590741643</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
